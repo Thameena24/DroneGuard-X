@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+data/*.db
+data/*.sqlite
+evidence/*
+.DS_Store
+Thumbs.db
