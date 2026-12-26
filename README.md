@@ -167,7 +167,7 @@ View key platform metrics, investigation activity and security findings in one p
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/DroneGuard-X.git
+git clone https://github.com/Thameena24/DroneGuard-X.git
 ```
 
 ### 2. Enter the project directory
